@@ -1,0 +1,1 @@
+print(bytes.fromhex("41 77 65 73 6f 6d 65 20 6a 6f 62 ...").decode())
